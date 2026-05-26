@@ -1,2 +1,2 @@
 # ManualForge
- Generate professional PLC training manuals from Allen-Bradley and Siemens program files
+Generate professional equipmemt manuals that actually matter from PLC software. Designed by engineers for engineers.
